@@ -30,3 +30,5 @@ addons/diorite/bin/*
 !addons/diorite/bin/.gdignore
 dist/
 shard.override.yml
+**/.bind_manifest.json
+**/.lapis_build_*.json
