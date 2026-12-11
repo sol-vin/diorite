@@ -6,8 +6,8 @@ module Diorite
     class WorkflowBuilder
       @addon_name : String = "diorite"
       @entry_point : String = "src/main.cr"
-      @godot_version : String = "4.8-rc1"
-      @lapis_ref : String = "4.8-rc1"
+      @godot_version : String = "4.8-stable"
+      @lapis_ref : String = "4.8-stable"
       @reusable_workflow : String = "sol-vin/lapis/.github/workflows/build-addon.yml"
       @os_matrix : Array(String) = ["ubuntu-latest", "windows-latest"]
       @run_specs : Bool = true
